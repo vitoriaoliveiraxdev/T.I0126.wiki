@@ -21,8 +21,8 @@ Durante essa etapa, foi possível entender melhor como os cabos são distribuíd
 
 
 
-<img width="1448" height="1086" alt="montagem do rack" src="https://github.com/user-attachments/assets/f6f93e65-f98e-48a7-9a8a-ca7d646681c9" />
-<img width="1448" height="1086" alt="montagem do rack 2" src="https://github.com/user-attachments/assets/42f38f8f-c723-4a11-bc46-32c496fdd705" />
+<img width="850" height="550" alt="montagem do rack" src="https://github.com/user-attachments/assets/f6f93e65-f98e-48a7-9a8a-ca7d646681c9" />
+<img width="850" height="550" alt="montagem do rack 2" src="https://github.com/user-attachments/assets/42f38f8f-c723-4a11-bc46-32c496fdd705" />
 
 ## 4. RACK E CABEAMENTO CONCLUÍDO
 
