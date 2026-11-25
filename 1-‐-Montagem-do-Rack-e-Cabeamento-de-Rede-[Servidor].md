@@ -12,7 +12,6 @@ Primeiramente, começamos a trabalhar na estrutura do rack, observando seus espa
 
 Depois, iniciamos a passagem dos cabos de rede pelo rack, tomando cuidado com a distribuição e a organização dos fios para facilitar as conexões.
 
-![Montagem do rack]
 
 ## 3. Cabeamento de Rede
 
@@ -20,7 +19,6 @@ Após preparar a estrutura, começamos a organizar os cabos de rede e realizar a
 
 Durante essa etapa, foi possível entender melhor como os cabos são distribuídos e conectados dentro de um rack. Também percebemos como a organização é importante para evitar confusão entre os fios e facilitar a identificação de cada conexão.
 
-![Cabeamento de rede]
 
 ## 4. O que aprendi com a atividade
 
