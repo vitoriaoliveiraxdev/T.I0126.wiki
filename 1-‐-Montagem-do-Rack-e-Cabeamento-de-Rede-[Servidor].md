@@ -20,12 +20,14 @@ Após preparar a estrutura, começamos a organizar os cabos de rede e realizar a
 Durante essa etapa, foi possível entender melhor como os cabos são distribuídos e conectados dentro de um rack. Também percebemos como a organização é importante para evitar confusão entre os fios e facilitar a identificação de cada conexão.
 
 
-## 4. O que aprendi com a atividade
-
-Essa atividade foi importante para conhecer melhor, na prática, como é feita a montagem de um rack e a organização de uma estrutura de rede.
-
-Consegui entender melhor a função dos componentes utilizados e perceber que a organização dos cabos faz bastante diferença na manutenção e no funcionamento de uma rede.
 
 <img width="1448" height="1086" alt="montagem do rack" src="https://github.com/user-attachments/assets/f6f93e65-f98e-48a7-9a8a-ca7d646681c9" />
 <img width="1448" height="1086" alt="montagem do rack 2" src="https://github.com/user-attachments/assets/42f38f8f-c723-4a11-bc46-32c496fdd705" />
+
+## 4. RACK E CABEAMENTO CONCLUÍDO
+
+
+
+
+
 
