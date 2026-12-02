@@ -54,24 +54,32 @@ Com isso, a infraestrutura ficou preparada para receber as próximas configuraç
 
 ## Registros da montagem e dos testes
 
-Nesta etapa, realizamos testes nos computadores e verificamos o funcionamento da rede. Também utilizamos o jogo Urban Terror para testar a comunicação entre as máquinas.
+Nesta etapa, realizamos testes nos computadores e verificamos o funcionamento da rede, utilizando o Urban Terror.
 
 ### Testes nos computadores
 
-![Computador em funcionamento](https://github.com/vitoriaoliveiraxdev/T.I0126/raw/main/IMG_2602.jpg)
+**Foto 1 – Computador em funcionamento**
 
-![Teste do jogo](https://github.com/vitoriaoliveiraxdev/T.I0126/raw/main/IMG_2603.jpg)
+![Foto 1](https://raw.githubusercontent.com/vitoriaoliveiraxdev/T.I0126/main/IMG_2602.jpg)
 
-![Estação de jogo](https://github.com/vitoriaoliveiraxdev/T.I0126/raw/main/IMG_2604.jpg)
+**Foto 2 – Teste do jogo**
+
+![Foto 2](https://raw.githubusercontent.com/vitoriaoliveiraxdev/T.I0126/main/IMG_2603.jpg)
+
+**Foto 3 – Estação de jogo**
+
+![Foto 3](https://raw.githubusercontent.com/vitoriaoliveiraxdev/T.I0126/main/IMG_2604.jpg)
+
+**Foto 4 – Testes realizados**
+
+![Foto 4](https://raw.githubusercontent.com/vitoriaoliveiraxdev/T.I0126/main/IMG_2605.jpg)
 
 ### Testes da rede
 
-![Participação nos testes](https://github.com/vitoriaoliveiraxdev/T.I0126/raw/main/IMG_2605.jpg)
+**Foto 5 – Testes de funcionamento**
 
-![Jogadores durante os testes](https://github.com/vitoriaoliveiraxdev/T.I0126/raw/main/IMG_2606.jpg)
+![Foto 5](https://raw.githubusercontent.com/vitoriaoliveiraxdev/T.I0126/main/IMG_2606.jpg)
 
-### Equipe do projeto
+**Foto 6 – Equipe durante o projeto**
 
-![Equipe trabalhando no projeto](https://github.com/vitoriaoliveiraxdev/T.I0126/raw/main/IMG_2609.jpg)
-
-
+![Foto 6](https://raw.githubusercontent.com/vitoriaoliveiraxdev/T.I0126/main/IMG_2609.jpg)
