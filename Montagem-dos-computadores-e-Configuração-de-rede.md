@@ -51,3 +51,27 @@ Ao finalizar essa fase, contamos com os 12 computadores montados e a rede local 
 
 Com isso, a infraestrutura ficou preparada para receber as próximas configurações, incluindo a instalação dos softwares e a preparação do ambiente para o campeonato de Urban Terror.
 
+
+## Registros da montagem e dos testes
+
+Nesta etapa, realizamos testes nos computadores e verificamos o funcionamento da rede. Também utilizamos o jogo Urban Terror para testar a comunicação entre as máquinas.
+
+### Testes nos computadores
+
+![Computador em funcionamento](https://github.com/vitoriaoliveiraxdev/T.I0126/raw/main/IMG_2602.jpg)
+
+![Teste do jogo](https://github.com/vitoriaoliveiraxdev/T.I0126/raw/main/IMG_2603.jpg)
+
+![Estação de jogo](https://github.com/vitoriaoliveiraxdev/T.I0126/raw/main/IMG_2604.jpg)
+
+### Testes da rede
+
+![Participação nos testes](https://github.com/vitoriaoliveiraxdev/T.I0126/raw/main/IMG_2605.jpg)
+
+![Jogadores durante os testes](https://github.com/vitoriaoliveiraxdev/T.I0126/raw/main/IMG_2606.jpg)
+
+### Equipe do projeto
+
+![Equipe trabalhando no projeto](https://github.com/vitoriaoliveiraxdev/T.I0126/raw/main/IMG_2609.jpg)
+
+
