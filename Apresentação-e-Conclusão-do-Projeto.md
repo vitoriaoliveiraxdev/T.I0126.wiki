@@ -1,5 +1,4 @@
-CCONCLUSÃO E AGRADECIMENTO 
-## Apresentação do projeto
+ ## Apresentação do projeto
 
 A apresentação da Lan House E-Gamer foi realizada no auditório, onde demonstramos a estrutura preparada para o projeto e o funcionamento do servidor. Além de conhecerem a proposta, os convidados tiveram a oportunidade de jogar e testar o servidor na prática, proporcionando uma experiência interativa e permitindo demonstrar o resultado do trabalho desenvolvido pela equipe.
 
