@@ -5,8 +5,15 @@ A apresentação da Lan House E-Gamer foi realizada no auditório, onde demonstr
 
 <img width="400" height="300" alt="WhatsApp Image 2026-12-04 at 11 02 51 (2) redmensionada" src="https://github.com/user-attachments/assets/cbf85f2a-0390-49de-99a9-a16a635dfbc2" />
 
+<img width="400" height="533" alt="arrumandoosdetalhespng" src="https://github.com/user-attachments/assets/28b9b086-1134-4765-9c66-031b4e5ac708" />
+
+<img width="400" height="533" alt="alunosjogandoredmensionada" src="https://github.com/user-attachments/assets/cd331c38-232a-4720-bc43-a79241562134" />
+
 
 # Experiência dos convidados
+
+<img width="400" height="300" alt="auditorioredmensionadapng" src="https://github.com/user-attachments/assets/0eba266a-9e50-4f3d-b3c4-6c231860aa00" />
+
 
 <img width="450" height="800" alt="clientesjogandoredmensionadapng" src="https://github.com/user-attachments/assets/30347966-1111-485c-8342-fc9de4261d18" />
 
@@ -26,8 +33,31 @@ A apresentação no auditório marcou uma etapa importante do projeto. Os convid
 Concluímos que o projeto contribuiu para o desenvolvimento de habilidades técnicas, como montagem e organização da infraestrutura, configuração e testes do servidor, além de competências como comunicação, colaboração e resolução de problemas. Foi uma experiência que aproximou o aprendizado teórico dos desafios práticos da área de Tecnologia da Informação.
 
 ## Integrantes do projeto
+* Agatha Lopes de Oliveira
 
+* Ana Carolina Barboza da Silva
+* Andrine Paulo Almeida Vicente da Silva
+* Augusto Reinaldo dos Santos Matos Junior
+* Clayton Ferreira Fernandes
+* Felipe Santos da Silva
+* Guilherme Antonio Anacleto Marciano
+* Guilherme do Nascimento Cavalcante
+* Guilherme Ferreira Matos
+* Gustavo Silva Dias
+* Joao Claudio Rodrigues
+* Joao Gustavo Ramos da Silva
+* Julio Gustavo Lima Barbosa
+* Larissa Rebeca do Livramento Garcia
+* Leonardo Rodrigues de Lima
+* Mariane Gonçalves dos Anjos
+* Murilo Aguiar Cabral
+* Paulo Henrique Felisberto Ferreira
+* Rafael Cardoso de Lira
+* Tainara Domingues Fernandes Leite
+* Victor Tesser Oliveira 
+* Vitória Oliveira dos Santos
 
+<img width="400" height="225" alt="todososalunosredmensionadapng" src="https://github.com/user-attachments/assets/394b329d-db49-428a-afd4-2cb155c7b0bf" />
 
 
 ## Agradecimentos 
